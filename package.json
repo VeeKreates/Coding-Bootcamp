@@ -1,0 +1,14 @@
+/*install a json package by opening the terminal and initializing an npm command npm -y*/
+
+{
+  "name": "coding-bootcamp",
+  "version": "1.0.0",
+  "description": "learning by building deployable applications to become a fullstack developer",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Kreisy",
+  "license": "ISC"
+}
