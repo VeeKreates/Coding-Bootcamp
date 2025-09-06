@@ -1,14 +1,21 @@
-/*install a json package by opening the terminal and initializing an npm command npm -y*/
-
 {
   "name": "coding-bootcamp",
   "version": "1.0.0",
   "description": "learning by building deployable applications to become a fullstack developer",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "node backend/server.js"
   },
+  "type": "module",
   "keywords": [],
   "author": "Kreisy",
-  "license": "ISC"
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "mongoose": "^8.18.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
 }
